@@ -87,3 +87,15 @@ console.log(gameName.split('-'));
 
 const baccha = 'Nesat ekta kuttarbaccha ';
 console.log(baccha.split(' '));
+
+const number22 =  1000000
+console.log ( number22.toLocaleString('en-IN') ) ;
+
+console.log(Math.random());
+console.log((Math.random()*10) + 1);
+console.log(Math.floor(Math.random()*10) + 1);
+
+const min = 10
+const max = 20
+
+console.log(Math.floor(Math.random() * (max - min + 1)) + min)
